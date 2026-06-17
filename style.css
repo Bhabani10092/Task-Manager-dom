@@ -1,0 +1,118 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+.container{
+    width:90%;
+    max-width:700px;
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.task-input{
+    display:flex;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.task-input input{
+    flex:1;
+    padding:10px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.task-input button{
+    padding:10px 20px;
+    background:#416c99;
+    border-radius: 20px;
+    color:rgb(237, 231, 231);
+    transition: all 0.3s ease;
+    border:none;
+    cursor:pointer;
+}
+
+.filters{
+    display:flex;
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.filter-btn{
+    padding:8px 15px;
+    border:none;
+    cursor:pointer;
+    background:#ddd;
+    border-radius: 15px;
+}
+
+.filter-btn.active{
+    background:#aec958;
+    color:white;
+}
+
+#searchInput{
+    width:100%;
+    padding:10px;
+    margin-bottom:20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;;
+}
+
+ul{
+    list-style:none;
+}
+
+li{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#eee;
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:5px;
+}
+
+.completed{
+    text-decoration:line-through;
+    opacity:0.6;
+}
+
+.actions button{
+    margin-left:5px;
+    padding:5px 10px;
+    cursor:pointer;
+    color: #000000;
+    background: rgb(42, 207, 81);
+    border-radius: 10px;
+}
+
+.footer{
+    margin-top:20px;
+    display:flex;
+    justify-content:space-between;
+}
+
+#clearCompleted{
+    background:red;
+    color:white;
+    border:none;
+    padding:8px 15px;
+}
